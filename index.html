@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Mai — Técnicos para tu hogar en Puebla</title>
+  <meta name="description" content="Mai: técnicos profesionales para tu hogar en Puebla. Cotiza sin registro, paga seguro a Mai y tu trabajo queda garantizado.">
+  <meta name="theme-color" content="#4b1480">
+  <link rel="icon" href="assets/logo-mai.jpg">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header class="encabezado">
+    <img class="logo" src="assets/logo-mai.jpg" alt="Mai — Técnicos para tu hogar">
+    <div class="encabezado-texto">
+      <p class="marca">Mai</p>
+      <p class="lema">Técnicos para tu hogar · Puebla</p>
+    </div>
+    <a class="boton-asesor" id="btn-asesor-top" href="#" target="_blank" rel="noopener">Hablar con un asesor</a>
+  </header>
+
+  <main>
+    <!-- ======= Pantalla: inicio ======= -->
+    <section id="pantalla-inicio" class="pantalla activa">
+      <h1>¿Qué vamos a hacer hoy?</h1>
+      <p class="subtitulo">Elige un oficio o busca tu servicio. Sin registro, sin contraseña.</p>
+
+      <label class="buscador">
+        <span class="buscador-icono" aria-hidden="true">⌕</span>
+        <input type="search" id="buscador" placeholder="Busca: plomero, fuga, tabla roca, chapa…" autocomplete="off">
+      </label>
+
+      <div id="lista-oficios" class="rejilla-oficios"></div>
+
+      <div id="sin-resultados" class="sin-resultados oculto">
+        <p>No encontramos ese servicio en la lista.</p>
+        <button class="boton boton-secundario" id="btn-no-veo">No veo mi servicio en la lista</button>
+      </div>
+
+      <div class="confianza">
+        <p><strong>Pago seguro:</strong> pagas a Mai con un link seguro después de confirmar tu cotización, no al técnico en efectivo. Tu trabajo queda garantizado.</p>
+        <p class="nota">Los precios son aproximados («alrededor de»). Tu cotización final puede variar según las opciones de técnicos disponibles para tu zona y fecha.</p>
+      </div>
+
+      <div class="salidas">
+        <button class="boton boton-secundario" id="btn-problema">Tengo un problema específico</button>
+        <a class="boton boton-whatsapp" id="btn-asesor" href="#" target="_blank" rel="noopener">Hablar con un asesor</a>
+      </div>
+    </section>
+
+    <!-- ======= Pantalla: oficio y servicios ======= -->
+    <section id="pantalla-oficio" class="pantalla">
+      <button class="boton-volver" data-volver="inicio">← Volver</button>
+      <h2 id="oficio-titulo"></h2>
+      <div id="oficio-tecnico"></div>
+      <p class="subtitulo">Elige el trabajo que necesitas:</p>
+      <div id="lista-servicios" class="lista-servicios"></div>
+      <button class="boton boton-secundario" id="btn-otro-trabajo">Otro trabajo de este oficio</button>
+    </section>
+
+    <!-- ======= Pantalla: cotización ======= -->
+    <section id="pantalla-cotizacion" class="pantalla">
+      <button class="boton-volver" data-volver="oficio">← Volver</button>
+      <h2>Tu cotización</h2>
+      <p class="servicio-elegido" id="servicio-elegido"></p>
+
+      <form id="form-cotizacion" novalidate>
+        <label>
+          Describe brevemente tu problema o trabajo
+          <textarea id="campo-descripcion" rows="3" placeholder="Ej. Quiero un muro de tablaroca de 4 m² a dos caras"></textarea>
+        </label>
+
+        <div class="dos-columnas">
+          <label>
+            Colonia
+            <input type="text" id="campo-colonia" placeholder="Ej. Centro" autocomplete="address-level3">
+          </label>
+          <label>
+            Código postal
+            <input type="text" id="campo-cp" placeholder="72000" inputmode="numeric" maxlength="5" autocomplete="postal-code">
+          </label>
+        </div>
+
+        <label>
+          ¿Qué tan urgente es?
+          <select id="campo-urgencia">
+            <option value="Sin prisa, esta semana">Sin prisa, esta semana</option>
+            <option value="En los próximos días">En los próximos días</option>
+            <option value="Hoy o mañana">Hoy o mañana</option>
+            <option value="Urgencia ahora">Urgencia ahora</option>
+          </select>
+        </label>
+
+        <label>
+          Fecha deseada (opcional)
+          <input type="date" id="campo-fecha">
+        </label>
+
+        <label class="campo-foto">
+          Foto del problema (opcional)
+          <input type="file" id="campo-foto" accept="image/*">
+          <span class="nota">La foto se ve aquí como vista previa. Al abrir WhatsApp, adjúntala en el chat: por seguridad, la foto no viaja dentro del enlace.</span>
+        </label>
+        <img id="foto-previa" class="foto-previa oculto" alt="Vista previa de tu foto">
+
+        <p class="nota">Precio aproximado. La cotización final puede variar según las opciones de técnicos disponibles; te confirmamos por WhatsApp antes de cualquier pago.</p>
+
+        <button type="submit" class="boton boton-whatsapp boton-grande">Enviar solicitud por WhatsApp</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>Mai · Técnicos para tu hogar · Puebla, México</p>
+    <p class="nota">Cotiza sin registro. El pago se hace a Mai con link seguro tras confirmar tu cotización.</p>
+  </footer>
+
+  <script src="js/catalogo.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
