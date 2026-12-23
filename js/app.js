@@ -136,7 +136,7 @@
     var telefono = $("campo-telefono").value.trim();
     var descripcion = $("campo-descripcion").value.trim();
     var medidas = $("campo-medidas").value.trim();
-    var colonia = $("campo-colonia").value.trim();
+    var direccion = $("campo-direccion").value.trim();
     var cp = $("campo-cp").value.trim();
     var urgencia = $("campo-urgencia").value;
     var fecha = $("campo-fecha").value;
@@ -152,7 +152,7 @@
     if (telefono) lineas.push("Teléfono: " + telefono);
     if (descripcion) lineas.push("Descripción: " + descripcion);
     if (medidas) lineas.push("Medidas / cantidad: " + medidas);
-    if (colonia) lineas.push("Colonia: " + colonia);
+    if (direccion) lineas.push("Dirección completa: " + direccion);
     if (cp) lineas.push("Código postal: " + cp);
     lineas.push("Urgencia: " + urgencia);
     if (fecha) lineas.push("Fecha deseada: " + fecha);
