@@ -96,17 +96,6 @@ const OFICIOS = [
     ]
   },
   {
-    id: "aire-acondicionado",
-    nombre: "Aire acondicionado",
-    sinonimos: "minisplit clima aire acondicionado gas refrigeracion",
-    servicios: [
-      { nombre: "Mantenimiento y limpieza de minisplit", precio: "alrededor de $600–$900 por equipo", nota: "Gas y refacciones aparte." },
-      { nombre: "Instalación de minisplit 1 tonelada", precio: "alrededor de $1,500–$2,500", nota: "Instalación básica; equipo y kit aparte." },
-      { nombre: "Recarga de gas", precio: "alrededor de $900 en adelante", nota: "Primero se busca la fuga." },
-      { nombre: "Diagnóstico / visita", precio: "alrededor de $300–$450", nota: "Descontable si aceptas el trabajo." }
-    ]
-  },
-  {
     id: "albanileria",
     nombre: "Albañilería",
     sinonimos: "albanil aplanado resane humedad barda muro block firme",
@@ -115,17 +104,6 @@ const OFICIOS = [
       { nombre: "Resane de humedad", precio: "alrededor de $800 en adelante", nota: "Con foto se afina la cotización." },
       { nombre: "Barda o muro de block", precio: "alrededor de $150–$200/m²", nota: "Mano de obra; material aparte." },
       { nombre: "Firme / contrapiso", precio: "cotización por m²", nota: "Según superficie y espesor." }
-    ]
-  },
-  {
-    id: "impermeabilizacion",
-    nombre: "Impermeabilización",
-    sinonimos: "impermeabilizar azotea gotera techo acrilico prefabricado",
-    servicios: [
-      { nombre: "Impermeabilización, mano de obra", precio: "alrededor de $45–$65/m²", nota: "Sin material." },
-      { nombre: "Acrílico con material incluido", precio: "alrededor de $160–$190/m²", nota: "Con garantía escrita." },
-      { nombre: "Prefabricado con material incluido", precio: "alrededor de $190–$240/m²", nota: "Estándar; premium se cotiza aparte." },
-      { nombre: "Reparación de gotera", precio: "cotización por m² de azotea", nota: "Tras foto o visita." }
     ]
   },
   {
@@ -173,27 +151,6 @@ const OFICIOS = [
       { nombre: "Limpieza profunda", precio: "alrededor de $800–$1,500", nota: "Según tamaño y estado." },
       { nombre: "Limpieza por hora", precio: "alrededor de $150/hora", nota: "Mínimo 3–4 horas." },
       { nombre: "Lavado de sala", precio: "alrededor de $550 en adelante", nota: "Servicio con equipo y productos." }
-    ]
-  },
-  {
-    id: "fumigacion",
-    nombre: "Fumigación",
-    sinonimos: "fumigar cucarachas plaga termitas insectos",
-    servicios: [
-      { nombre: "Fumigación casa o departamento", precio: "alrededor de $550–$900", nota: "Según tamaño y plaga." },
-      { nombre: "Fumigación contra cucarachas", precio: "alrededor de $650–$950", nota: "Refuerzo se cotiza según caso." },
-      { nombre: "Inspección de termitas", precio: "alrededor de $300", nota: "Descontable si aceptas el tratamiento." }
-    ]
-  },
-  {
-    id: "mudanzas",
-    nombre: "Mudanzas y fletes",
-    sinonimos: "mudanza flete camioneta traslado mover",
-    servicios: [
-      { nombre: "Flete local chico", precio: "alrededor de $600–$1,200 por viaje", nota: "Camioneta y chofer; cargadores según caso." },
-      { nombre: "Mudanza departamento", precio: "cotización por volumen y distancia", nota: "Transporte y cargadores." },
-      { nombre: "Mudanza casa completa", precio: "cotización por proyecto", nota: "Embalaje aparte." },
-      { nombre: "Flete por hora con ayudante", precio: "alrededor de $450–$700/hora", nota: "Chofer y ayudante." }
     ]
   },
   {
