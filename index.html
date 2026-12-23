@@ -36,7 +36,7 @@
 
       <div id="sin-resultados" class="sin-resultados oculto">
         <p>No encontramos ese servicio en la lista.</p>
-        <button class="boton boton-secundario" id="btn-no-veo">No veo mi servicio en la lista</button>
+        <button class="boton boton-secundario" id="btn-no-veo">Otro servicio / cotización personalizada</button>
       </div>
 
       <div class="confianza">
@@ -67,9 +67,25 @@
       <p class="servicio-elegido" id="servicio-elegido"></p>
 
       <form id="form-cotizacion" novalidate>
+        <div class="dos-columnas">
+          <label>
+            Tu nombre
+            <input type="text" id="campo-nombre" placeholder="Ej. María" autocomplete="name">
+          </label>
+          <label>
+            Tu teléfono / WhatsApp
+            <input type="tel" id="campo-telefono" placeholder="Ej. 221 000 0000" autocomplete="tel">
+          </label>
+        </div>
+
         <label>
           Describe brevemente tu problema o trabajo
           <textarea id="campo-descripcion" rows="3" placeholder="Ej. Quiero un muro de tablaroca de 4 m² a dos caras"></textarea>
+        </label>
+
+        <label>
+          Medidas o cantidad (si aplica)
+          <input type="text" id="campo-medidas" placeholder="Ej. 4 m², 2 piezas, 3 metros lineales…">
         </label>
 
         <div class="dos-columnas">
