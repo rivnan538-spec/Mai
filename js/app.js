@@ -132,7 +132,10 @@
   }
 
   function construirMensaje() {
+    var nombre = $("campo-nombre").value.trim();
+    var telefono = $("campo-telefono").value.trim();
     var descripcion = $("campo-descripcion").value.trim();
+    var medidas = $("campo-medidas").value.trim();
     var colonia = $("campo-colonia").value.trim();
     var cp = $("campo-cp").value.trim();
     var urgencia = $("campo-urgencia").value;
@@ -145,7 +148,10 @@
       "Trabajo: " + estado.servicio.nombre,
       "Precio de referencia: " + estado.servicio.precio + " (aproximado)"
     ];
+    if (nombre) lineas.push("Nombre: " + nombre);
+    if (telefono) lineas.push("Teléfono: " + telefono);
     if (descripcion) lineas.push("Descripción: " + descripcion);
+    if (medidas) lineas.push("Medidas / cantidad: " + medidas);
     if (colonia) lineas.push("Colonia: " + colonia);
     if (cp) lineas.push("Código postal: " + cp);
     lineas.push("Urgencia: " + urgencia);
@@ -168,15 +174,17 @@
     $("buscador").addEventListener("input", function (e) { pintarOficios(e.target.value); });
 
     $("btn-no-veo").addEventListener("click", function () {
-      window.open(enlaceWhatsApp(
-        "Hola Mai, no veo mi servicio en la lista. Esto es lo que necesito: "
-      ), "_blank");
+      abrirCotizacion(
+        { nombre: "Otro servicio", sinonimos: "", servicios: [] },
+        { nombre: "Cotización personalizada", precio: "cotización según el trabajo", nota: "" }
+      );
     });
 
     $("btn-problema").addEventListener("click", function () {
-      window.open(enlaceWhatsApp(
-        "Hola Mai, tengo un problema específico y quiero escribirlo: "
-      ), "_blank");
+      abrirCotizacion(
+        { nombre: "Otro servicio", sinonimos: "", servicios: [] },
+        { nombre: "Problema específico / cotización personalizada", precio: "cotización según el trabajo", nota: "" }
+      );
     });
 
     $("btn-otro-trabajo").addEventListener("click", function () {
@@ -190,7 +198,11 @@
 
     document.querySelectorAll("[data-volver]").forEach(function (boton) {
       boton.addEventListener("click", function () {
-        mostrarPantalla(boton.getAttribute("data-volver"));
+        var destino = boton.getAttribute("data-volver");
+        if (destino === "oficio" && (!estado.oficio || OFICIOS.indexOf(estado.oficio) === -1)) {
+          destino = "inicio";
+        }
+        mostrarPantalla(destino);
       });
     });
 
